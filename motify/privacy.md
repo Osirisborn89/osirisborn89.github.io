@@ -1,6 +1,6 @@
 # MOTify: Privacy Policy
 
-**Last updated: 30 April 2026**  
+**Last updated: 21 May 2026**  
 **Developer: Osirisborn Studio**  
 **App: MOTify: MOT Reminder & Tracker**  
 **Package: com.osirisborn.mottracker**
@@ -58,6 +58,7 @@ Notification content includes MOT expiry dates and vehicle registrations. Notifi
 | DVSA MOT History API (gov.uk) | MOT history lookup | Vehicle registration | No -- lookup only |
 | Cloudflare Workers | Proxy for DVSA API key protection | Vehicle registration | No -- request only, no logs |
 | Google Play Billing | Premium purchase (one-time GBP2.99) | Payment handled by Google | Google privacy policy applies |
+| RevenueCat | Premium entitlement management | Anonymous user ID, purchase receipt, app version/platform | Yes -- anonymised purchase data only. [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy) |
 
 ---
 
